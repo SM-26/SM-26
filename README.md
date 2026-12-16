@@ -71,7 +71,7 @@ I'm a software engineer and enterprise systems consultant with diverse interests
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5424](https://github.com/python-telegram-bot/python-telegram-bot/issues/5424#issuecomment-7694782481) in [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)
+1. 🗣 Commented on [#1800](https://github.com/gelenmedya/rustyfiles/issues/1800#issuecomment-7750414376) in [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
 <!--END_SECTION:activity-->
 
 ### 📺 Latest YouTube Videos
