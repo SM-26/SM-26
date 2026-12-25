@@ -71,7 +71,7 @@ I'm a software engineer and enterprise systems consultant with diverse interests
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5445](https://github.com/python-telegram-bot/python-telegram-bot/pull/5445#issuecomment-7910522472) in [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)
+1. 🗣 Commented on [#28](https://github.com/LennardKittner/HyperHeadset/issues/28#issuecomment-8048438012) in [LennardKittner/HyperHeadset](https://github.com/LennardKittner/HyperHeadset)
 <!--END_SECTION:activity-->
 
 ### 📺 Latest YouTube Videos
