@@ -71,7 +71,7 @@ I'm a software engineer and enterprise systems consultant with diverse interests
 
 ### :zap: Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5445](https://github.com/python-telegram-bot/python-telegram-bot/pull/5445) in [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)
+1. 🎉 Merged PR [#5466](https://github.com/python-telegram-bot/python-telegram-bot/pull/5466) in [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)
 <!--END_SECTION:activity-->
 
 ### 📺 Latest YouTube Videos
